@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adhil | Portfolio</title>
+
+<style>
+:root{
+    --primary:#0f172a;
+    --secondary:#2563eb;
+    --accent:#38bdf8;
+    --bg:#f8fafc;
+    --card:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+    color:#1e293b;
+}
+
+.hero{
+    min-height:100vh;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    font-weight:400;
+    margin-bottom:20px;
+    color:#cbd5e1;
+}
+
+.hero p{
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 24px;
+    background:white;
+    color:var(--secondary);
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:var(--secondary);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:var(--secondary);
+    margin-bottom:15px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:8px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+    font-size:1.1rem;
+}
+
+footer{
+    background:var(--primary);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+#typing{
+    color:var(--accent);
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.8rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Adhil</h1>
+        <h2 id="typing"></h2>
+
+        <p>
+            17-year-old Diploma student in Electrical & Electronics Engineering
+            at SSM Polytechnic College. Passionate about electrical systems,
+            electronics, practical engineering, and the future of Artificial
+            Intelligence.
+        </p>
+
+        <a href="#about" class="btn">Explore Portfolio</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Education</h3>
+            <ul>
+                <li>Diploma in Electrical & Electronics Engineering (2nd Year)</li>
+                <li>SSM Polytechnic College</li>
+                <li>Kuttipuram Technical High School</li>
+                <li>SSLC Score: 95%</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Skills</h3>
+            <ul>
+                <li>Electrical Wiring & Connections</li>
+                <li>Electrical Circuit Diagram Drawing</li>
+                <li>Basic Electronics Coding</li>
+                <li>Electrical Practical Work</li>
+                <li>Technical Problem Solving</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Certifications</h3>
+            <ul>
+                <li>NSS Volunteer</li>
+                <li>NSQF Examination</li>
+                <li>Electrical Practical Examination</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+    <h2 class="section-title">Projects & Experience</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Model Car Project</h3>
+            <p>
+                Designed and built a model car during 10th standard,
+                applying basic engineering and electronics concepts.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Electrical Wiring Experience</h3>
+            <p>
+                Participated in electrical wiring work in schools and
+                colleges, gaining hands-on practical experience.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Internships & Training</h3>
+            <p>
+                Participated in various internship programs and technical
+                training sessions to improve engineering skills.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section>
+    <h2 class="section-title">Activities</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Football Player</h3>
+            <p>
+                Active participant in football, developing teamwork,
+                leadership, and discipline.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>NSS Volunteer</h3>
+            <p>
+                Contributed to community service activities through the
+                National Service Scheme (NSS).
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- GOAL -->
+<section>
+    <h2 class="section-title">Career Goal</h2>
+
+    <div class="card">
+        <p style="text-align:center;font-size:1.1rem;">
+            My ambition is to contribute to India's growth in
+            Education and Artificial Intelligence through innovation,
+            engineering, and technology.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <p>📧 adhillaise6ssm@gmail.com</p>
+    <p>📍 Malaparambil House, Ezhur</p>
+
+    <button onclick="showMessage()" class="btn">
+        Say Hello
+    </button>
+
+    <p id="message" style="margin-top:15px;font-weight:bold;"></p>
+</section>
+
+<footer>
+    © 2026 Adhil | Electrical & Electronics Engineering Student
+</footer>
+
+<script>
+// Typing Animation
+const text =
+"Electrical & Electronics Engineering Student";
+let i = 0;
+
+function typeWriter(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 60);
+    }
+}
+typeWriter();
+
+// Button Message
+function showMessage(){
+    document.getElementById("message").innerHTML =
+    "Thank you for visiting my portfolio!";
+}
+</script>
+
+</body>
+</html>
